@@ -120,7 +120,7 @@ nav#tabbar{
 .droplet-wrap{ width:148px; height:170px; margin:4px auto 2px; position:relative; }
 .droplet-glow{
   position:absolute; inset:-30% ; border-radius:50%;
-  background:radial-gradient(circle, rgba(156,203,174,.55), transparent 65%);
+  background:radial-gradient(circle, rgba(220,80,80,.55), transparent 65%);
   filter:blur(8px); opacity:.35; transition:opacity 1s ease, transform 1s ease;
   animation:breathe 5.5s ease-in-out infinite;
 }

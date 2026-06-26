@@ -228,7 +228,7 @@ function droplet(): string {
     <svg viewBox="0 0 100 170" width="148" height="170">
       <defs>
         <linearGradient id="dropFill" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#bfe6cd"/><stop offset="1" stop-color="#4F9168"/>
+          <stop offset="0" stop-color="#ffb3b3"/><stop offset="1" stop-color="#c0392b"/>
         </linearGradient>
         <radialGradient id="hl" cx="0.35" cy="0.32" r="0.5">
           <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
@@ -236,11 +236,11 @@ function droplet(): string {
         <clipPath id="dropClip"><path d="M50 8 C50 8 88 64 88 102 a38 42 0 1 1-76 0 C12 64 50 8 50 8 z"/></clipPath>
       </defs>
       <g clip-path="url(#dropClip)">
-        <rect x="0" y="0" width="100" height="170" fill="#E6F2EA"/>
+        <rect x="0" y="0" width="100" height="170" fill="#ffe5e5"/>
         <rect x="0" y="${fillY}" width="100" height="170" fill="url(#dropFill)" style="transition:y 1.1s cubic-bezier(.4,0,.2,1)"/>
         <ellipse cx="34" cy="78" rx="16" ry="22" fill="url(#hl)" opacity="${radiance}"/>
       </g>
-      <path d="M50 8 C50 8 88 64 88 102 a38 42 0 1 1-76 0 C12 64 50 8 50 8 z" fill="none" stroke="#9CCBAE" stroke-width="1.5"/>
+      <path d="M50 8 C50 8 88 64 88 102 a38 42 0 1 1-76 0 C12 64 50 8 50 8 z" fill="none" stroke="#e88080" stroke-width="1.5"/>
     </svg>
     <div class="droplet-pct">${completedDays()}/30</div>
   </div>`;

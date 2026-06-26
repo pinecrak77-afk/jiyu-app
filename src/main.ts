@@ -1,5 +1,5 @@
 "use strict";
-import '../styles.css';
+import '../styles.scss';
 
 /* ============================================================
    TIPOS
@@ -219,10 +219,12 @@ function renderTabbar(): void {
    GOTA DE LUZ (SVG)
    ============================================================ */
 function droplet(): string {
-  const pct     = Math.min(1, completedDays() / 30);
-  const fillY   = 150 - (pct * 108);
-  const glowOp  = (0.18 + pct * 0.55).toFixed(2);
+  const pct      = Math.min(1, completedDays() / 30);
+  const fillY    = 150 - (pct * 108);
+  const glowOp   = (0.18 + pct * 0.55).toFixed(2);
   const radiance = (0.35 + pct * 0.65).toFixed(2);
+  const textColor = pct < 0.45 ? '#2F6B4F' : '#ffffff';
+  const textShadow = pct < 0.45 ? 'none' : '0 1px 6px rgba(31,61,46,.45)';
   return `<div class="droplet-wrap" role="img" aria-label="Tu gota de luz, ${Math.round(pct * 100)} por ciento de radiancia">
     <div class="droplet-glow" style="opacity:${glowOp}"></div>
     <svg viewBox="0 0 100 170" width="148" height="170">
@@ -242,7 +244,7 @@ function droplet(): string {
       </g>
       <path d="M50 8 C50 8 88 64 88 102 a38 42 0 1 1-76 0 C12 64 50 8 50 8 z" fill="none" stroke="#9CCBAE" stroke-width="1.5"/>
     </svg>
-    <div class="droplet-pct">${completedDays()}/30</div>
+    <div class="droplet-pct" style="color:${textColor};text-shadow:${textShadow}">${completedDays()}/30</div>
   </div>`;
 }
 
